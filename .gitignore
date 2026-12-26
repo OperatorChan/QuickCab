@@ -1,0 +1,7 @@
+/source/build/
+/mods/QuickCab/QuickCab.dll
+*.pdb
+*.obj
+*.log
+*.ini
+.vs/

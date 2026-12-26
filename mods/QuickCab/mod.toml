@@ -1,0 +1,20 @@
+name = "QuickCab"
+version = "1.3.0"
+loader = "4.1.0"
+game = ["8bc760ee0dcf"]
+events = ["tick", "frame", "camera"]
+
+[[setting]]
+name = "instant camera"
+default = "true"
+help = "Cut to a new vehicle after QuickCab gets the seat. Set false for the game's usual camera travel."
+
+[[setting]]
+name = "shift reverse"
+default = "false"
+help = "Also use Shift+Tab to go back. Change the Steam overlay shortcut first."
+
+[[setting]]
+name = "show names"
+default = "true"
+help = "Show the machine name after a successful switch."
