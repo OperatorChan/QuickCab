@@ -1,0 +1,49 @@
+QuickCab 1.3.0   |   Dirt Town 0.2.0   |   Windows x64
+Steam public build 27535554 (8bc760ee0dcf)
+
+INSTALL OR UPDATE
+
+1. Close Dirt Town. Back up your profiles. In your Steam Library, right-click
+   Dirt Town and select Manage > Browse local files. Look for dirttown.exe.
+
+2. If Dirt Town Mod Loader 4.1.4 is already installed, skip to step 3.
+   Otherwise, download DirtTownModLoader_4.1.4.zip from veilednet at
+   https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.4
+   Back up any existing version.dll first. Copy the loader's version.dll
+   into the folder containing dirttown.exe. Only install DLLs you trust.
+
+3. Extract QuickCab-1.3-MP.zip outside the game. Copy the extracted mods
+   folder into the folder containing dirttown.exe. Merge folders if prompted.
+   Upgrading from 1.2? Replace just these two files and keep your settings.
+
+   mods\QuickCab\QuickCab.dll
+   mods\QuickCab\mod.toml
+
+   Remove any old QuickCab ZIP from mods. Keep other mods in place.
+   QuickCab is a local code mod. Workshop subscriptions do not install it.
+
+4. Start Dirt Town. Check mods\modloader.log for "QuickCab: 1.3.0 ready"
+   and "Camera support: ready". Load a site and press Tab.
+
+DRIVE
+
+Park before switching. QuickCab does not apply the brakes.
+Click an available vehicle or use Up/Down and Enter. Hover for full names.
+Tab or Esc closes the menu. Ctrl+Tab in gameplay goes to the previous
+available vehicle. A guest may need to wait for the host to grant the seat.
+The local camera cuts on confirmation in chase and cab views.
+
+MULTIPLAYER AND EIGHT PLAYERS
+
+Each player who wants Tab installs QuickCab and the loader locally.
+Use one player-limit mod, such as Dirt Town More Players, separately.
+Follow that version's requirements on the host and guests. QuickCab reads
+the existing session roster and does not increase the player limit.
+Eight-player and camera tests used simulated sessions. Live testing is pending.
+
+SETTINGS AND REMOVAL
+
+Close the game and edit mod_configs\QuickCab.ini. To restore smooth travel,
+change or add the line "instant camera = false" without quotes. Restart.
+To disable QuickCab, rename mods\QuickCab to mods\_QuickCab with the game
+closed. Leave version.dll in place if any other mods still need the loader.
